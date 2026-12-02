@@ -1,0 +1,32 @@
+# Terraform
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfvars
+*.tfvars.json
+*.tfplan
+tfplan
+crash.log
+crash.*.log
+
+# Security
+*.pem
+*.key
+*.p12
+*.pfx
+.env
+.env.*
+.aws/
+
+# NodeJS
+node_modules/
+npm-debug.log
+build/
+dist/
+
+# IDE
+.vscode/
+.idea/
+
+# Logs
+*.log
