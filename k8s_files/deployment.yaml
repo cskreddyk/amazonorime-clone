@@ -17,7 +17,7 @@ spec:
     spec:
       containers:
       - name: pandacloud-container
-        image: 309395755719.dkr.ecr.us-east-1.amazonaws.com/amazon-prime:latest
+        image: 799009192789.dkr.ecr.ap-northeast-1.amazonaws.com/amazon-prime@sha256:92112e6106ba340f3c628a7f87a5f224d0bf4a7acb62b1d6e2199d64866060be
         ports:
         - containerPort: 3000
 ...
